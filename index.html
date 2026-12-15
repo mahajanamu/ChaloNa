@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ChaloNa · Plans are better together</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="bar wrap">
+<button class="brand" onclick="go(0)" aria-label="ChaloNa home"><svg width="42" height="40" viewBox="0 0 44 40" fill="none" stroke-width="6" stroke-linecap="round"><path stroke="#6335dd" d="M21 16C10 1 -4 20 9 29Q16 34 24 22"/><path stroke="#ff653e" d="M22 23C33 4 46 20 36 29Q30 34 24 27M31 8l2-4M38 12l4-2"/></svg>Chalo<span>Na</span></button>
+<nav></nav><div class="tools">
+<label class="city"><i data-i="pin"></i><select aria-label="City" id="city"><option>Mumbai</option><option>Pune</option></select><i data-i="down"></i></label>
+<button class="primary create" onclick="edit()"><i data-i="plus"></i>Create plan</button>
+<button id="profile" aria-label="Demo profile" onclick="profiles()"></button></div>
+</div></header>
+<main class="wrap">
+<section class="hero"><div><h1>Kya <em>scene</em> hai?</h1>
+<p>Discover plans, meet new people and go together.</p>
+<label class="search"><i data-i="search"></i><input id="search" type="search" placeholder="Search plans, places or activities" aria-label="Search plans"></label></div></section>
+<div id="categories"></div>
+<div class="line"><h2 id="heading"></h2><div class="actions"><label class="pill"><i data-i="calendar"></i><select id="when" aria-label="Date"><option>Any date</option><option>Today</option><option>Tomorrow</option><option>This weekend</option><option>Next 7 days</option></select><i data-i="down"></i></label><button class="pill" id="filter" onclick="filters()"></button></div></div>
+<div id="grid"></div>
+<footer>ChaloNa · Local demo · Sample events are fictional</footer></main>
+<dialog></dialog><div role="status" id="toast"></div>
+<script src="app.js"></script><script src="plans.js"></script></body></html>
+
